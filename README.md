@@ -23,8 +23,10 @@ Building a platform that brings payment collection, payouts, reconciliation, and
 - 🔐 Payment security, fraud prevention, and risk controls
 - 🤖 AI-powered financial tools and Model Context Protocol (MCP) integrations
 
-🌐 **Website:** [rigepay.co.ke](https://rigepay.co.ke)  
-📚 **Developer API:** [api.rigepay.co.ke](https://api.rigepay.co.ke/api/v1)
+🌐 **Website:** [rigepay.co.ke](https://www.rigepay.co.ke/)  
+📚 **Developer docs:** [developer.rigepay.co.ke](https://developer.rigepay.co.ke/)  
+📱 **Merchant app:** [RigePay on Google Play](https://play.google.com/store/apps/details?id=com.rigepay.merchant)  
+🏢 **Company:** [RigePay Technologies Ltd](https://www.rigepay.co.ke/company-profile/)
 
 ---
 
